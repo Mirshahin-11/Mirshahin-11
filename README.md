@@ -13,7 +13,6 @@ I'm currently building my foundations in Full-Stack Development while exploring 
 - 🎓 Computer Engineering student at Baku Higher Oil School.
 - 💻 Learning Full-Stack Development.
 - 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🔐 Interested in Cybersecurity.
 - ⚙️ Experienced with Generative AI tools and workflow automation.
 - 🌱 Always learning, experimenting, and building.
 
