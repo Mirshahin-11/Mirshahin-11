@@ -23,6 +23,7 @@ I'm currently building my foundations in Full-Stack Development while exploring 
 
 - C++
 - Python
+
 **Web Development**
 
 - HTML
